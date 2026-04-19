@@ -1,0 +1,87 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void PlayerController_Start_m1D83076E8B136A71051F2F02545EE04947D3A8CF (void);
+extern void PlayerController_Update_m1F4051EB5BCBCCE5EEE2E3E49B7E278C3B14EC33 (void);
+extern void PlayerController_Jump_mA1AE5FDC39F88F78568A88C4CF6D08FDC6D7E908 (void);
+extern void PlayerController_ApplyTilt_m6A30B4CB493396C6A01CABB2B8FCC58BF74CD371 (void);
+extern void PlayerController_OnCollisionEnter2D_m28C67E4361403BA9990C1E6D9526F78362591667 (void);
+extern void PlayerController_HandleHit_m06A047DF5B44786394FA1398DCAD68D6F9CA35EF (void);
+extern void PlayerController_RestartGame_m59D8E0F988C8A3A6F5BE05265AFA127F055DAFB0 (void);
+extern void PlayerController_ResetPlayer_m41083F3623551E42A38F5BABED97B0BC9531F348 (void);
+extern void PlayerController__ctor_mDDAB7C7D82E1A5B3E6C197B1AB9D653DFE554F33 (void);
+extern void PipeMovement_Update_mCFA6516306C77898DFC38E4EE7B1F4B0AA7825FA (void);
+extern void PipeMovement__ctor_mAC528728263D8CF233C25A52F327BA0523D16199 (void);
+extern void PipeSpawner_Start_m9F6ED44EB7D89C1CA2D049EC58307A2EDCF5A4F7 (void);
+extern void PipeSpawner_Update_m7C48F57C52C82127108D4E4EE5AFEC64D1E05ACA (void);
+extern void PipeSpawner_SpawnPipe_mBECA1E54733830C99DFDB5DA35B203485DC8190C (void);
+extern void PipeSpawner__ctor_m40436CAE22058599D2A1EC8B56D8E8EE7979DE0A (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
+static Il2CppMethodPointer s_methodPointers[17] = 
+{
+	PlayerController_Start_m1D83076E8B136A71051F2F02545EE04947D3A8CF,
+	PlayerController_Update_m1F4051EB5BCBCCE5EEE2E3E49B7E278C3B14EC33,
+	PlayerController_Jump_mA1AE5FDC39F88F78568A88C4CF6D08FDC6D7E908,
+	PlayerController_ApplyTilt_m6A30B4CB493396C6A01CABB2B8FCC58BF74CD371,
+	PlayerController_OnCollisionEnter2D_m28C67E4361403BA9990C1E6D9526F78362591667,
+	PlayerController_HandleHit_m06A047DF5B44786394FA1398DCAD68D6F9CA35EF,
+	PlayerController_RestartGame_m59D8E0F988C8A3A6F5BE05265AFA127F055DAFB0,
+	PlayerController_ResetPlayer_m41083F3623551E42A38F5BABED97B0BC9531F348,
+	PlayerController__ctor_mDDAB7C7D82E1A5B3E6C197B1AB9D653DFE554F33,
+	PipeMovement_Update_mCFA6516306C77898DFC38E4EE7B1F4B0AA7825FA,
+	PipeMovement__ctor_mAC528728263D8CF233C25A52F327BA0523D16199,
+	PipeSpawner_Start_m9F6ED44EB7D89C1CA2D049EC58307A2EDCF5A4F7,
+	PipeSpawner_Update_m7C48F57C52C82127108D4E4EE5AFEC64D1E05ACA,
+	PipeSpawner_SpawnPipe_mBECA1E54733830C99DFDB5DA35B203485DC8190C,
+	PipeSpawner__ctor_m40436CAE22058599D2A1EC8B56D8E8EE7979DE0A,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
+};
+static const int32_t s_InvokerIndices[17] = 
+{
+	9276,
+	9276,
+	9276,
+	9276,
+	7219,
+	9276,
+	9276,
+	9276,
+	9276,
+	9276,
+	9276,
+	9276,
+	9276,
+	9276,
+	9276,
+	16541,
+	9276,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
+const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
+{
+	"Assembly-CSharp.dll",
+	17,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
